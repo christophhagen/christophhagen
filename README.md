@@ -16,6 +16,7 @@ You can find some of my other projects on my website [**christophhagen.de**](htt
 
 Most of my repositories are written in/for Swift, because it's a very modern, safe, and versatile language.
 
+- [SoilModel](https://github.com/christophhagen/SoilModel) allows charmingly simple data models compatible with [SOIL](https://github.com/DLR-RB/soil-documentation)
 - [BinaryCodable](https://github.com/christophhagen/BinaryCodable) is a binary encoder/decoder for Swift `Codable` types
 - [StateModel](https://github.com/christophhagen/StateModel) is an easy-to-use data model framework similar to Swift Data 
 - [HealthKitExtensions](https://github.com/christophhagen/HealthKitExtensions) makes it easier to work with Apple HealthKit
